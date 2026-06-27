@@ -1,0 +1,12 @@
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Local databases & test outputs
+*.db
+forensic_brief_*.md
+
+# Testing & environment caches
+.pytest_cache/
+.vscode/
+.env
